@@ -47,12 +47,12 @@ I enjoy bridging the gap between **backend reliability** and **frontend aestheti
 
 ### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=react,tailwind,html,css,js,next" />
 </p>
 
 ### Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,supabase" />
 </p>
 
 ### DevOps & Tools
