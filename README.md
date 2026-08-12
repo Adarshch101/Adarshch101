@@ -67,7 +67,7 @@ I enjoy working across the entire development lifecycle — from **UI architectu
 ### 💻 Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript,html,css" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,typescript,html,css" />
 </p>
 
 ### 🎨 Frontend
