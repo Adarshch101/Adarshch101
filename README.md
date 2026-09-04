@@ -129,26 +129,10 @@ I enjoy working across the entire development lifecycle — from **UI architectu
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,jest" />
 </p>
 
-**Git • GitHub • GitHub Actions • CI/CD • Docker • Postman • Jest**
+**Git • GitHub • GitHub Actions • CI/CD • Postman **
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adarshch101&show_icons=true&theme=radical&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarshch101&layout=compact&theme=radical&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adarshch101&theme=radical&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Adarshch101&theme=radical&no-frame=true&row=1&column=6"/>
-</p>
-
----
 
 ## 🚀 Featured Projects
 
@@ -202,52 +186,6 @@ Web-based examination platform designed to manage online exams and user interact
 
 ---
 
-### 🌐 Personal Portfolio
-
-**JavaScript**
-
-Personal portfolio website showcasing projects, technical skills and development experience.
-
-**Focus:** React • Tailwind CSS • UI/UX
-
----
-
-## 📌 More Projects
-
-My GitHub currently contains **34 repositories**, including projects such as:
-
-* `web-scrapper`
-* `audio-chat-plateform`
-* `ai_video_training_plateform`
-* `multipose_multiobject_detection_from_video`
-* `PropertyIntelligence`
-* `clinic-queue-management-system`
-* `team-portfolio`
-* `market-researcher`
-* `bookverse`
-* `Direct-Send`
-* `shopping-app`
-* `exe-web-app`
-* `todo-app`
-* `ga-wing-survey`
-* `Auction-Plateform`
-* `my-portfolio`
-* `Ro-website`
-* `Exam-System`
-* `Travel-Explorer`
-* `Study-Notion`
-* `react-forms`
-* `react-top-courses`
-* `random-gif`
-* `react-new`
-* `BackEnd-Development`
-* `food-website`
-* `react-router`
-
-These projects span **full-stack development, AI, computer vision, web scraping, e-commerce, education, dashboards and modern frontend development**.
-
----
-
 ## 🧠 AI Engineering Focus
 
 I'm currently expanding beyond traditional full-stack development into **AI application engineering**.
@@ -280,9 +218,6 @@ AI Applications
 
 ## 🔥 Current Technology Interests
 
-* **MERN Stack**
-* **Next.js**
-* **TypeScript**
 * **LLMs**
 * **RAG**
 * **Pinecone**
@@ -292,7 +227,6 @@ AI Applications
 * **Computer Vision**
 * **Firebase**
 * **Supabase**
-* **Web Scraping**
 * **Real-Time Applications**
 * **CI/CD**
 * **Cloud & Deployment**
